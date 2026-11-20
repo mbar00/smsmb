@@ -1,0 +1,19 @@
+# B4A build output and IDE backups
+B4A/Objects/
+B4A/AutoBackups/
+B4J/Objects/
+B4i/Objects/
+
+# Archives and build artifacts
+*.zip
+*.apk
+*.aab
+
+# Signing keys (never commit)
+*.keystore
+*.jks
+
+# OS junk
+Thumbs.db
+.DS_Store
+desktop.ini
